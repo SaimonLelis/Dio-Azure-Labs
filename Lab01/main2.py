@@ -4,7 +4,7 @@ import pyodbc
 import uuid
 
 # Configuração do Blob
-blobConnectionString = "DefaultEndpointsProtocol=https;AccountName=stadevlab001westus001;AccountKey=...;EndpointSuffix=core.windows.net"
+blobConnectionString = "--"
 blobContainerName = "fotos"
 blobAccountName = "LAB001"
 
@@ -13,8 +13,8 @@ conn = pyodbc.connect(
     'DRIVER={ODBC Driver 18 for SQL Server};'
     'SERVER=dbsrvdevwestuslab001.database.windows.net,1433;'
     'DATABASE=sqllab001dbdevwestus;'
-    'UID=slelissantosadminuser6202@dbsrvdevwestuslab001;'
-    'PWD=73*59639Jqes7c*mF298WT9BG;'
+    'UID=--@dbsrvdevwestuslab001;'
+    'PWD=--;'
     'Encrypt=yes;TrustServerCertificate=no;Connection Timeout=30;'
 )
 cursor = conn.cursor()

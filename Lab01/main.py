@@ -9,10 +9,10 @@ from dotenv import load_dotenv
 
 SQL_SERVER = "dbsrvdevwestuslab001.database.windows.net"
 SQL_DATABASE = "sqllab001dbdevwestus"
-SQL_USER = "slelissantosadminuser6202@dbsrvdevwestuslab001"
-SQL_PASSWORD = "73*59639Jqes7c*mF298WT9BG"
+SQL_USER = "--"
+SQL_PASSWORD = "--"
 
-blobConnectionString = "DefaultEndpointsProtocol=https;AccountName=stadevlab001westus001;AccountKey=KH7o6+kvjldWhOAD5lmBOtQ2m4EBKymjC/eXplJBULP3rINj6mhy2H8G/75ZvkQEVUehUacg2TQQ+AStCE46IQ==;EndpointSuffix=core.windows.net"
+blobConnectionString = "--"
 blobContainerName = "fotos"
 blobAccountName = "stadevlab001westus001"
 
