@@ -12,7 +12,7 @@ SQL_DATABASE = "sqllab001dbdevwestus"
 SQL_USER = ""
 SQL_PASSWORD = ""
 
-blobConnectionString = ""
+blobConnectionString0 = ""
 blobContainerName = "fotos"
 blobAccountName = "stadevlab001westus001"
 
@@ -26,7 +26,7 @@ product_image = st.file_uploader('Imagem do Produto', type=['jpeg', 'png', 'jpg'
 
 #Save Img Blob
 def upload_blob(file):
-    blob_service_client = BlobServiceClient.from_connection_string(blobConnectionString)
+    blob_service_client = BlobServiceClient.from_connection_string(blobConnectionString0)
     container_client = blob_service_client.get_container_client(blobContainerName)
     blob_name = str(uuid.uuid4()) + file.name
     blob_client = container_client.get_blob_client(blob_name)
