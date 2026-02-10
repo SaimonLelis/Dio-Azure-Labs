@@ -9,10 +9,10 @@ from dotenv import load_dotenv
 
 SQL_SERVER = "dbsrvdevwestuslab001.database.windows.net"
 SQL_DATABASE = "sqllab001dbdevwestus"
-SQL_USER = "--"
-SQL_PASSWORD = "--"
+SQL_USER = ""
+SQL_PASSWORD = ""
 
-blobConnectionString = "--"
+blobConnectionString = ""
 blobContainerName = "fotos"
 blobAccountName = "stadevlab001westus001"
 
